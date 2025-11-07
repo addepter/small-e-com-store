@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial; margin:0; padding:0}
+.header{display:flex;justify-content:space-between;align-items:center;padding:1rem;background:#3c796d;color:#fff}
+.header button{margin-left:.5rem;padding:.5rem 1rem;border-radius:6px;border:0;cursor:pointer}
+.app main{padding:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem}
+.card{border:1px solid #ddd;padding:1rem;border-radius:8px;display:flex;flex-direction:column;gap:.5rem}
+.card button{margin-top:auto;padding:.5rem}
+.cart-list{max-width:800px;margin:0 auto}
+.cart-item{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid #eee}
+.footer{padding:1rem;text-align:center;color:#666}
